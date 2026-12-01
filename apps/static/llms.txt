@@ -1,0 +1,26 @@
+# Robot Dojo
+
+> AI that knows you. Your personal AI system on your own private server. You control your data, even in the cloud.
+
+Robot Dojo is open source under the MIT license (https://github.com/adamkalamchi/dojo) and in private beta, by invitation. White Belt is hosted: your own private server, run for you, $200/mo. Black Belt is self-hosted: run it yourself from the open-source repo on your own AWS, free. Each hosted server's disk opens only with two keys, one released by AWS KMS only to an attested published release and one held only by the customer, so Robot Dojo cannot read customer data. Customers bring their own model keys.
+
+## Pages
+
+- [Home](https://robotdojo.ai/): what Robot Dojo is, pricing, and how to get started.
+- [Privacy](https://robotdojo.ai/privacy): what is stored where, and what Robot Dojo can and cannot see.
+- [Terms](https://robotdojo.ai/terms): the hosted and self-hosted terms.
+- [Licensing](https://robotdojo.ai/licensing): the open-source code.
+- [Source code](https://github.com/adamkalamchi/dojo): the dojo repo.
+
+## Common Questions
+
+- What is Robot Dojo?: Robot Dojo is a personal AI system that knows you. It gathers your chats, mail, calendar, and meetings into one memory on your own private server, and every Claude app you use (chat, phone, voice, Claude Code) reaches it. Chat with full memory, work on your own data, and build the ideas you have always had.
+- Who is Robot Dojo for?: Founders, builders, and entrepreneurs tired of repeating themselves to AI. You already have the context (inbox, calendar, meetings, chats), and Robot Dojo turns it into memory that follows you across every session. The private beta is a small cohort, by invitation.
+- Is this like Garry Tan's GBrain?: Similar arc, different audience. GBrain (https://github.com/garrytan/gbrain) is a developer tool: a knowledge graph you or an agent fills by writing markdown pages. Robot Dojo reads what you already did (email, calendar, meeting notes, your AI chats), so you don't write pages, and your coding agent sets it up for you.
+- Where does my data live?: On White Belt, on your own private server, plus an encrypted backup copy. Both are in Robot Dojo's AWS account and both are unreadable by Robot Dojo: the server's disk opens only with two keys, one released by AWS KMS only to an attested published release and one that only you hold, on your Mac and in your recovery file. The backup is sealed under your key. On Black Belt, everything runs on your own AWS account.
+- Can Robot Dojo read my data?: No. Without the key on your Mac, nobody can open your data, Robot Dojo included. Robot Dojo sees your billing details, your invitation, and content-free telemetry (setup steps, error kinds, versions, record counts per source, server health and size), which you can view yourself. Model calls go from your server to the providers you choose, under your own keys.
+- What does it cost?: White Belt is hosted: your own private server, run for you, $200/mo. Black Belt is self-hosted: run it yourself from the open-source repo on your own AWS, free. Either way you bring your own model keys: your Claude plan for chats, and your own Anthropic API key for background work under a budget you set.
+- Is it open source?: Yes. The whole repo is open source under the MIT license: https://github.com/adamkalamchi/dojo. During the private beta, the repo is open to invited users.
+- What should I connect?: Start with the accounts that already know you: your Google accounts (mail, calendar, Meet, Drive), meeting notes from Granola or Plaud, and Claude itself, so every Claude app shares the same memory. Your agent walks you through each one.
+- Do I need a dedicated computer?: No. White Belt runs on your own server in the cloud. You need a Mac with Claude Code to set it up. Your Mac holds one of the two keys, and your server asks it again whenever it restarts.
+- How do I get Robot Dojo?: Robot Dojo is in private beta, by invitation: send your email and GitHub handle to miyagi@robotdojo.ai. Accept the GitHub invitation, then paste https://github.com/adamkalamchi/dojo into Claude Code on your Mac. Your agent installs dojo, names and creates your server, and walks you through connecting your accounts.

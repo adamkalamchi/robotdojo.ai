@@ -1,0 +1,275 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "outputDirectory": "apps",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000; includeSubDomains; preload"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.clarity.ms https://scripts.clarity.ms; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://robotdojo.ai https://*.robotdojo.ai https://www.google-analytics.com https://region1.google-analytics.com https://www.google.com https://www.clarity.ms https://*.clarity.ms; frame-ancestors 'none'"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/connect",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/login",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/chat",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/chat/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/apps/chat",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/apps/chat/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/account",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/account/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/accounts",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/accounts/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/apps/account",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/apps/account/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/docs",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/docs/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/finetuning",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/faq",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ask",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/install-success",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/architecture",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/setup",
+      "destination": "/#install",
+      "permanent": false
+    },
+    {
+      "source": "/subscription",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/workbench",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/workbench/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/apps/workbench",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/apps/workbench/:path*",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/sw.js",
+      "destination": "/static/sw.js"
+    },
+    {
+      "source": "/version.json",
+      "destination": "/static/version.json"
+    },
+    {
+      "source": "/topics",
+      "destination": "/viewer/index.html"
+    },
+    {
+      "source": "/topics/:path*",
+      "destination": "/viewer/index.html"
+    },
+    {
+      "source": "/agents",
+      "destination": "/viewer/index.html"
+    },
+    {
+      "source": "/agents/:path*",
+      "destination": "/viewer/index.html"
+    },
+    {
+      "source": "/user",
+      "destination": "/viewer/index.html"
+    },
+    {
+      "source": "/user/:path*",
+      "destination": "/viewer/index.html"
+    },
+    {
+      "source": "/people/:path*",
+      "destination": "/viewer/index.html"
+    },
+    {
+      "source": "/companies/:path*",
+      "destination": "/viewer/index.html"
+    },
+    {
+      "source": "/places/:path*",
+      "destination": "/viewer/index.html"
+    },
+    {
+      "source": "/entities/:path*",
+      "destination": "/viewer/index.html"
+    },
+    {
+      "source": "/workbenches/:path*",
+      "destination": "/viewer/index.html"
+    },
+    {
+      "source": "/auth-google-guidance",
+      "destination": "/auth-google-guidance.html"
+    },
+    {
+      "source": "/install.sh",
+      "destination": "/static/install.sh"
+    },
+    {
+      "source": "/uninstall.sh",
+      "destination": "/static/uninstall.sh"
+    },
+    {
+      "source": "/auth/google/guidance",
+      "destination": "/auth-google-guidance"
+    },
+    {
+      "source": "/api/bb-revocation.json",
+      "destination": "/api/bb-revocation"
+    },
+    {
+      "source": "/google6102e1268ece5472",
+      "destination": "/static/google6102e1268ece5472"
+    },
+    {
+      "source": "/google47ea960176c26d43",
+      "destination": "/static/google47ea960176c26d43"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/static/sitemap.xml"
+    },
+    {
+      "source": "/robots.txt",
+      "destination": "/static/robots.txt"
+    },
+    {
+      "source": "/llms.txt",
+      "destination": "/static/llms.txt"
+    },
+    {
+      "source": "/llms-full.txt",
+      "destination": "/static/llms-full.txt"
+    },
+    {
+      "source": "/og-image.png",
+      "destination": "/static/og-image.png"
+    },
+    {
+      "source": "/04cd6a859b58d643813c2a7187934426.txt",
+      "destination": "/static/04cd6a859b58d643813c2a7187934426.txt"
+    }
+  ]
+}
