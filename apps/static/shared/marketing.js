@@ -9,7 +9,6 @@ const REPO_URL = 'https://github.com/adamkalamchi/dojo';
 
 // NAV_LINKS — ordered left-to-right; real page links.
 const NAV_LINKS = [
-  { label: 'Pricing', href: '/#belts' },
 ];
 
 // ─── Private Beta banner ─────────────────────────────────────────
