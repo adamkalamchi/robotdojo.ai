@@ -107,7 +107,7 @@ function _injectInstallModal() {
       <h2 class="m-modal-title">Get Robot Dojo</h2>
       <ul class="m-modal-steps">
         <li>On your Mac, paste this link into Claude Code</li>
-        <li>Your agent signs you in with GitHub, names and creates your server, and installs dojo</li>
+        <li>Your agent signs you in with GitHub, has you name your server, creates it, and installs dojo</li>
         <li>Subscribe on the payment page it opens ($49 a month beta price)</li>
         <li>The agent then walks you through connecting your accounts</li>
       </ul>

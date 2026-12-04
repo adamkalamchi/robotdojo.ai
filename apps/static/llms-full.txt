@@ -42,7 +42,7 @@ No. White Belt runs on your own server in the cloud. You need a Mac with Claude 
 
 ### How do I get Robot Dojo?
 
-On your Mac, paste https://github.com/adamkalamchi/dojo into Claude Code. Your agent signs you in with GitHub, names and creates your server, and installs dojo. Subscribe on the payment page it opens ($49 a month beta price). The agent then walks you through connecting your accounts.
+On your Mac, paste https://github.com/adamkalamchi/dojo into Claude Code. Your agent signs you in with GitHub, has you name your server, creates it, and installs dojo. Subscribe on the payment page it opens ($49 a month beta price). The agent then walks you through connecting your accounts.
 
 ## Pages
 
@@ -68,7 +68,7 @@ We cannot read either.
 
 - Your sign-up: your GitHub username and account ID, and the server name you choose (it becomes your server's address).
 
-- Content-free telemetry, part of the beta: setup steps, errors by type, versions, record counts per source, server health and size. Your agent can show you every event sent.
+- Content-free telemetry: setup steps, errors by type, versions, record counts per source, server health and size. Your agent can show you every event sent.
 
 Never your content, names, or text.
 
@@ -86,7 +86,7 @@ Robot Dojo's use and transfer of information received from Google APIs to any ot
 
 #### Deletion
 
-When you ask, we delete your data right away: your server, its disk, and your encrypted backup copy. Nothing is kept. Your encryption key is scheduled for deletion immediately; AWS requires a 7-day wait before it is destroyed, but your data is already gone.
+When you ask, we delete your data right away: your server, its disk, and your encrypted backup copy. Nothing of it is kept. Stripe keeps its billing records. Your encryption key is scheduled for deletion immediately; AWS requires a 7-day wait before it is destroyed, but your data is already gone.
 
 If your payment stops, your server stops and your sealed data is kept for 30 days in case you pay again, then deleted the same way. A new server that is not paid for within a day is deleted.
 
