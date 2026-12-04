@@ -1081,11 +1081,11 @@ main > .m-section-alt {
 
 
 /* =================================================================
-   Private Beta banner, capability matrix layout flip, skills section,
+   Beta banner, capability matrix layout flip, skills section,
    and belts CTA row.
    ================================================================= */
 
-/* Private Beta banner.
+/* Beta banner.
    WHY position: sticky top: 0 — stays pinned to viewport top during scroll.
    The nav follows immediately beneath (also sticky). */
 .m-beta-banner {

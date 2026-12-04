@@ -1,5 +1,5 @@
 /* Robot Dojo — Marketing Shell
-   Renders the Private Beta banner, nav, and footer on all marketing pages.
+   Renders the Beta banner, nav, and footer on all marketing pages.
    WHY shared: every marketing page calls initMarketing() in a small inline
    <script type="module">; consistency across surfaces is enforced here, not
    duplicated in each HTML file. */
@@ -11,7 +11,7 @@ const REPO_URL = 'https://github.com/adamkalamchi/dojo';
 const NAV_LINKS = [
 ];
 
-// ─── Private Beta banner ─────────────────────────────────────────
+// ─── Beta banner ─────────────────────────────────────────
 //
 // WHY this exists: access to robotdojo.ai is gated by manually granted keys.
 // The banner makes the access model explicit at the top of every marketing
@@ -30,7 +30,7 @@ export function renderBetaBanner() {
   banner.className = 'm-beta-banner';
   banner.setAttribute('role', 'status');
   banner.setAttribute('aria-live', 'polite');
-  banner.textContent = 'Private beta';
+  banner.textContent = 'Beta';
   document.body.prepend(banner);
 }
 
@@ -189,7 +189,7 @@ function initCopyButtons() {
   });
 }
 
-// WHY banner-first: the Private Beta banner is the access-model signal a
+// WHY banner-first: the Beta banner is the access-model signal a
 // personal-contact visitor must see at the top. renderNav() inserts the nav
 // directly beneath it via insertBefore(...nextSibling).
 export function initMarketing() {

@@ -10,7 +10,7 @@ Robot Dojo is a personal AI system that knows you. It gathers your chats, mail, 
 
 ### Who is Robot Dojo for?
 
-Founders, builders, and entrepreneurs tired of repeating themselves to AI. You already have the context (inbox, calendar, meetings, chats), and Robot Dojo turns it into memory that follows you across every session. The private beta is a small cohort.
+Founders, builders, and entrepreneurs tired of repeating themselves to AI. You already have the context (inbox, calendar, meetings, chats), and Robot Dojo turns it into memory that follows you across every session.
 
 ### Is this like Garry Tan's GBrain?
 
@@ -116,7 +116,7 @@ White Belt is hosted: your own private server, run for you, billed monthly throu
 
 Black Belt is self-hosted: run the open-source code from github.com/adamkalamchi/dojo on your own AWS, free, under the MIT license.
 
-Robot Dojo is in private beta. The service may change or stop at any time.
+Robot Dojo is in beta. The service may change or stop at any time.
 
 #### Your data
 
