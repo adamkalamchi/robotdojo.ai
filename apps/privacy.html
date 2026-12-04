@@ -40,7 +40,7 @@
     "name": "Privacy Policy — Robot Dojo",
     "url": "https://robotdojo.ai/privacy",
     "description": "Robot Dojo privacy policy. Your data lives on your own server, locked with a key only you hold. We can't read it.",
-    "dateModified": "2026-11-30",
+    "dateModified": "2026-12-04",
     "isPartOf": { "@id": "https://robotdojo.ai/#website" }
   }
   </script>
@@ -61,7 +61,7 @@
   </nav>
   <main class="m-content" role="main">
     <h1>Privacy</h1>
-    <p style="color:var(--text-muted); font-size:0.85rem;">Last updated: November 30, 2026</p>
+    <p style="color:var(--text-muted); font-size:0.85rem;">Last updated: December 4, 2026</p>
 
     <h2>The short version</h2>
     <p>You control your data, even in the cloud. We can't read it. We see billing, your sign-up, and content-free numbers about setup and your server.</p>
@@ -76,13 +76,13 @@
     <h2>What we can see</h2>
     <ul>
       <li>Billing, through Stripe: your email, GitHub username, and payment.</li>
-      <li>Your sign-up: your GitHub username and the server name you choose (it becomes your server's address).</li>
-      <li>Content-free telemetry, part of the beta: setup steps, errors by type, versions, record counts per source, server health and size. You can view every event with <code>dojo telemetry</code>.</li>
+      <li>Your sign-up: your GitHub username and account ID, and the server name you choose (it becomes your server's address).</li>
+      <li>Content-free telemetry, part of the beta: setup steps, errors by type, versions, record counts per source, server health and size. Your agent can show you every event sent.</li>
     </ul>
     <p>Never your content, names, or text.</p>
 
     <h2>AI providers</h2>
-    <p>Model calls go from your server to the providers you choose (Anthropic, Google, OpenAI) under your own keys. Those providers see the request text, under their terms.</p>
+    <p>Model calls go from your server to the providers you choose (Anthropic, xAI, Google, and OpenAI) under your own keys. Those providers see the request text, under their terms.</p>
 
     <h2>Google</h2>
     <p>Google sign-in uses Robot Dojo's Google app, which is not yet verified by Google and is limited to 100 users. Your Google data stays on your server and in your sealed backup.</p>
@@ -92,6 +92,7 @@
 
     <h2>Deletion</h2>
     <p>When you ask, we delete your data right away: your server, its disk, and your encrypted backup copy. Nothing is kept. Your encryption key is scheduled for deletion immediately; AWS requires a 7-day wait before it is destroyed, but your data is already gone.</p>
+    <p>If your payment stops, your server stops and your sealed data is kept for 30 days in case you pay again, then deleted the same way. A new server that is not paid for within a day is deleted.</p>
 
     <h2>Black Belt</h2>
     <p>Self-hosted Black Belt sends nothing to Robot Dojo. If you are concerned about security or control, run it yourself from the open-source repo.</p>

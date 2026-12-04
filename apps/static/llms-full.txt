@@ -22,7 +22,7 @@ On White Belt, on your own private server, plus an encrypted backup copy. Both a
 
 ### Can Robot Dojo read my data?
 
-No. Without the key on your Mac, nobody can open your data, Robot Dojo included. Robot Dojo sees your billing details, your sign-up, and content-free telemetry (setup steps, error kinds, versions, record counts per source, server health and size), which you can view yourself. Model calls go from your server to the providers you choose, under your own keys.
+No. Without your key, nobody can open your data, Robot Dojo included. Robot Dojo sees your billing details, your sign-up, and content-free telemetry (setup steps, error kinds, versions, record counts per source, server health and size), which you can view yourself. Model calls go from your server to the providers you choose, under your own keys.
 
 ### What does it cost?
 
@@ -48,261 +48,136 @@ On your Mac, paste https://github.com/adamkalamchi/dojo into Claude Code. Your a
 
 ### Privacy
 
-Privacy Policy — Robot Dojo
+Last updated: December 4, 2026
 
+#### The short version
 
+You control your data, even in the cloud. We can't read it. We see billing, your sign-up, and content-free numbers about setup and your server.
 
+#### Where your data is stored
 
+- Your own server (White Belt), in Robot Dojo's AWS account. Its disk opens only with two keys: one released by AWS KMS only to an attested, published release, and one only you hold, on your Mac and in your recovery file.
 
+- An encrypted backup copy in Robot Dojo's AWS account, sealed under your key.
 
+We cannot read either.
 
+#### What we can see
 
+- Billing, through Stripe: your email, GitHub username, and payment.
 
+- Your sign-up: your GitHub username and account ID, and the server name you choose (it becomes your server's address).
 
+- Content-free telemetry, part of the beta: setup steps, errors by type, versions, record counts per source, server health and size. Your agent can show you every event sent.
 
+Never your content, names, or text.
 
+#### AI providers
 
+Model calls go from your server to the providers you choose (Anthropic, xAI, Google, and OpenAI) under your own keys. Those providers see the request text, under their terms.
 
+#### Google
 
+Google sign-in uses Robot Dojo's Google app, which is not yet verified by Google and is limited to 100 users. Your Google data stays on your server and in your sealed backup.
 
+#### Google API Services
 
+Robot Dojo's use and transfer of information received from Google APIs to any other app will adhere to Google API Services User Data Policy, including the Limited Use requirements.
 
+#### Deletion
 
+When you ask, we delete your data right away: your server, its disk, and your encrypted backup copy. Nothing is kept. Your encryption key is scheduled for deletion immediately; AWS requires a 7-day wait before it is destroyed, but your data is already gone.
 
+If your payment stops, your server stops and your sealed data is kept for 30 days in case you pay again, then deleted the same way. A new server that is not paid for within a day is deleted.
 
+#### Black Belt
 
+Self-hosted Black Belt sends nothing to Robot Dojo. If you are concerned about security or control, run it yourself from the open-source repo.
 
+#### This website
 
- Private beta
+This website may use basic analytics to understand traffic.
 
+#### Contact
 
- Privacy
-
- Last updated: November 30, 2026
-
- The short version
-
- You control your data, even in the cloud. We can't read it. We see billing, your sign-up, and content-free numbers about setup and your server.
-
- Where your data is stored
-
-
- Your own server (White Belt), in Robot Dojo's AWS account. Its disk opens only with two keys: one released by AWS KMS only to an attested, published release, and one only you hold, on your Mac and in your recovery file.
-
- An encrypted backup copy in Robot Dojo's AWS account, sealed under your key.
-
-
- We cannot read either.
-
- What we can see
-
-
- Billing, through Stripe: your email, GitHub username, and payment.
-
- Your sign-up: your GitHub username and the server name you choose (it becomes your server's address).
-
- Content-free telemetry, part of the beta: setup steps, errors by type, versions, record counts per source, server health and size. You can view every event with dojo telemetry.
-
-
- Never your content, names, or text.
-
- AI providers
-
- Model calls go from your server to the providers you choose (Anthropic, Google, OpenAI) under your own keys. Those providers see the request text, under their terms.
-
- Google
-
- Google sign-in uses Robot Dojo's Google app, which is not yet verified by Google and is limited to 100 users. Your Google data stays on your server and in your sealed backup.
-
- Google API Services
-
- Robot Dojo's use and transfer of information received from Google APIs to any other app will adhere to Google API Services User Data Policy, including the Limited Use requirements.
-
- Deletion
-
- When you ask, we delete your data right away: your server, its disk, and your encrypted backup copy. Nothing is kept. Your encryption key is scheduled for deletion immediately; AWS requires a 7-day wait before it is destroyed, but your data is already gone.
-
- Black Belt
-
- Self-hosted Black Belt sends nothing to Robot Dojo. If you are concerned about security or control, run it yourself from the open-source repo.
-
- This website
-
- This website may use basic analytics to understand traffic.
-
- Contact
-
- miyagi@robotdojo.ai
-
-
-
- &copy; 2026 Robot Dojo, LLC
-
- Home
- Licensing
- Privacy
- Terms
+miyagi@robotdojo.ai
 
 ### Terms of Service
 
-Terms of Service — Robot Dojo
+Last updated: December 4, 2026
 
+#### The short version
 
+Your data is yours. White Belt is a hosted beta service provided as is, and our liability is limited. If you want full control, run Black Belt yourself.
 
+#### The plans
 
+White Belt is hosted: your own private server, run for you, billed monthly through Stripe. Cancel any time in the Stripe customer portal. If payment stops, your server stops; your sealed data is kept for 30 days, then deleted. A new server that is not paid for within a day is deleted. Leaving deletes your data but does not cancel your subscription; cancel it in the portal.
 
+Black Belt is self-hosted: run the open-source code from github.com/adamkalamchi/dojo on your own AWS, free, under the MIT license.
 
+Robot Dojo is in private beta. The service may change or stop at any time.
 
+#### Your data
 
+You own your data. Your server opens only with a key you hold. We cannot read it. When you ask, we delete it right away: server, disk, and backup copy.
 
+#### Your responsibilities
 
+- Your own backups, keys, and recovery file. If you lose your key and your recovery file, your data cannot be opened by anyone, including us. You can reconnect your sources to rebuild.
 
+- Your model provider keys and their costs. Anthropic, xAI, Google, OpenAI, and the other services you connect apply their own terms.
 
+- Following the law, and not attacking or overloading the service or anyone else's server.
 
+#### No warranty
 
+Robot Dojo is provided "as is" and "as available," without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose, and non-infringement.
 
+#### Limitation of liability
 
+To the maximum extent permitted by law, Robot Dojo, LLC is not liable for any data loss, corruption, unavailability, security breach, or any indirect, incidental, special, consequential, or other damages of any kind, arising from your use of Robot Dojo, whether hosted or self-hosted. Our total liability is capped at the fees you paid us in the month before the claim, which is $0 for Black Belt.
 
+#### Indemnity
 
+You agree to indemnify and hold Robot Dojo, LLC harmless from any claims, losses, and costs arising from your use of Robot Dojo or your breach of these terms.
 
+#### Want full control?
 
+If you are concerned about security or control, run Black Belt yourself from the open-source repo.
 
+#### Changes
 
+These terms may change as the product evolves. Continued use means you accept the changes.
 
+#### Contact
 
- Private beta
-
-
- Terms of Service
-
- Last updated: November 30, 2026
-
- The short version
-
- Your data is yours. White Belt is a hosted beta service provided as is, and our liability is limited. If you want full control, run Black Belt yourself.
-
- The plans
-
- White Belt is hosted: your own private server, run for you, billed monthly through Stripe. Cancel any time in the Stripe customer portal.
-
- Black Belt is self-hosted: run the open-source code from github.com/adamkalamchi/dojo on your own AWS, free, under the MIT license.
-
- Robot Dojo is in private beta. The service may change or stop at any time.
-
- Your data
-
- You own your data. Your server opens only with a key you hold. We cannot read it. When you ask, we delete it right away: server, disk, and backup copy.
-
- Your responsibilities
-
-
- Your own backups, keys, and recovery file. If you lose your key and your recovery file, your data cannot be opened by anyone, including us. You can reconnect your sources to rebuild.
-
- Your model provider keys and their costs. Anthropic, Google, OpenAI, and the other services you connect apply their own terms.
-
- Following the law, and not attacking or overloading the service or anyone else's server.
-
-
-
- No warranty
-
- Robot Dojo is provided "as is" and "as available," without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose, and non-infringement.
-
- Limitation of liability
-
- To the maximum extent permitted by law, Robot Dojo, LLC is not liable for any data loss, corruption, unavailability, security breach, or any indirect, incidental, special, consequential, or other damages of any kind, arising from your use of Robot Dojo, whether hosted or self-hosted. Our total liability is capped at the fees you paid us in the month before the claim, which is $0 for Black Belt.
-
- Indemnity
-
- You agree to indemnify and hold Robot Dojo, LLC harmless from any claims, losses, and costs arising from your use of Robot Dojo or your breach of these terms.
-
- Want full control?
-
- If you are concerned about security or control, run Black Belt yourself from the open-source repo.
-
- Changes
-
- These terms may change as the product evolves. Continued use means you accept the changes.
-
- Contact
-
- miyagi@robotdojo.ai
-
-
-
- &copy; 2026 Robot Dojo, LLC
-
- Home
- Licensing
- Privacy
- Terms
+miyagi@robotdojo.ai
 
 ### Licensing
 
-Licensing — Robot Dojo
+Last updated: November 30, 2026
 
+The whole Robot Dojo repo is open source under the MIT license: github.com/adamkalamchi/dojo.
 
+- See exactly what your AI does with your data.
 
+- Check that the release your server runs is the one published in the repo.
 
+- Run it yourself, change it, and build on it.
 
+#### White Belt
 
+The hosted service: your own private server, run for you from this code. Its use is covered by the terms.
 
+#### Black Belt
 
+The same code, self-hosted: run it yourself on your own AWS, free, under the MIT license.
 
+#### Your data
 
+Across both, your data is yours. The license governs the Robot Dojo software, not the data you create with it.
 
+#### Contact
 
-
-
-
-
-
-
-
-
-
-
-
-
- Private beta
-
-
- Licensing
-
- Last updated: 2026-11-30
-
- The whole Robot Dojo repo is open source under the MIT license: github.com/adamkalamchi/dojo.
-
-
- See exactly what your AI does with your data.
-
- Check that the release your server runs is the one published in the repo.
-
- Run it yourself, change it, and build on it.
-
-
-
- White Belt
-
- The hosted service: your own private server, run for you from this code. Its use is covered by the terms.
-
- Black Belt
-
- The same code, self-hosted: run it yourself on your own AWS, free, under the MIT license.
-
- Your data
-
- Across both, your data is yours. The license governs the Robot Dojo software, not the data you create with it.
-
- Contact
-
- miyagi@robotdojo.ai
-
-
-
- &copy; 2026 Robot Dojo, LLC
-
- Home
- Licensing
- Privacy
- Terms
+miyagi@robotdojo.ai
