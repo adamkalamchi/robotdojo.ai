@@ -38,7 +38,6 @@ export function renderNav() {
   const existing = document.querySelector('.m-nav.marketing-nav');
   if (existing) {
     _injectInstallModal();
-    _bindNav(existing);
     _bindModalTriggers();
     return;
   }
@@ -55,16 +54,11 @@ export function renderNav() {
 
   nav.innerHTML = `
     <a href="/" class="m-nav-brand" aria-label="Robot Dojo home">
-      <img src="/static/img/logo.svg" alt="Robot Dojo" width="36" height="36">
+      <img src="/static/img/logo.svg" alt="" width="36" height="36">
       <span class="m-nav-brand-text">
         <span class="m-nav-brand-name">Robot Dojo</span>
       </span>
     </a>
-    <button class="m-hamburger" aria-label="Menu" aria-expanded="false">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-        <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
-      </svg>
-    </button>
     <div class="m-nav-links">
       ${linkHtml}
       <a class="m-btn m-btn-primary m-nav-cta" href="#" data-modal="install">Get Started</a>
@@ -81,20 +75,7 @@ export function renderNav() {
 
   // Install modal
   _injectInstallModal();
-  _bindNav(nav);
   _bindModalTriggers();
-}
-
-function _bindNav(nav) {
-  if (!nav || nav.dataset.marketingBound === '1') return;
-  nav.dataset.marketingBound = '1';
-  // Hamburger toggle
-  const hamburger = nav.querySelector('.m-hamburger');
-  const linksEl = nav.querySelector('.m-nav-links');
-  hamburger?.addEventListener('click', () => {
-    const open = linksEl.classList.toggle('open');
-    hamburger.setAttribute('aria-expanded', open);
-  });
 }
 
 function _bindModalTriggers() {
@@ -160,6 +141,8 @@ function _injectInstallModal() {
 // ─── Footer ──────────────────────────────────────────────────────
 
 export function renderFooter() {
+  // Idempotent like the banner: pages that ship a static footer keep it.
+  if (document.querySelector('.m-footer')) return;
   const footer = document.createElement('footer');
   footer.className = 'm-footer';
   footer.setAttribute('role', 'contentinfo');

@@ -26,7 +26,7 @@
   --bg3:       var(--md-surface-container);
   --text:      var(--md-on-surface);
   --text-dim:  var(--md-on-surface-variant);
-  --text-muted:#a0aec0;
+  --text-muted:#6b7280;
   --accent:    var(--md-primary);
   --accent-hover: #2563eb;
   --border:    var(--md-outline-variant);
@@ -60,7 +60,7 @@ body {
   border-bottom: 1px solid var(--border);
 }
 
-.m-nav-brand { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; }
+.m-nav-brand { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; min-height: 44px; }
 .m-nav-brand img { height: 36px; width: 36px; }
 .m-nav-brand-text { display: flex; flex-direction: column; line-height: 1.2; }
 .m-nav-brand-name {
@@ -73,7 +73,7 @@ body {
 }
 
 .m-nav-links { display: flex; align-items: center; gap: 0.25rem; }
-.m-nav-cta { margin-left: 0.75rem; }
+.m-nav-cta { margin-left: 0.75rem; min-height: 44px; }
 .m-nav-link {
   color: var(--text-dim); text-decoration: none; font-size: 0.875rem;
   padding: 0.5rem 0.75rem; border-radius: var(--radius);
@@ -128,14 +128,11 @@ body {
 }
 .m-callout strong { color: var(--text); }
 
-/* Hamburger */
-.m-hamburger {
-  display: none; background: none; border: none; cursor: pointer;
-  padding: 0.75rem; color: var(--text-dim);
-  min-width: 44px; min-height: 44px;
-  align-items: center; justify-content: center;
-}
-.m-hamburger svg { width: 22px; height: 22px; }
+/* Balanced wraps keep a lone last word off its own line on narrow screens. */
+h1, h2, h3, .m-problem-big, .m-section-header p { text-wrap: balance; }
+/* pretty, not balance: the hero line has forced breaks, which balance ignores. */
+.m-hero-sub { text-wrap: pretty; }
+.m-nowrap { white-space: nowrap; }
 
 /* --- Sections --- */
 .m-section {
@@ -383,7 +380,7 @@ main > .m-section-alt {
   width: 48px; height: 48px; margin-bottom: 1rem;
 }
 .m-belt-tier {
-  font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em;
+  font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em;
   color: var(--text-muted); margin-bottom: 0.75rem; font-weight: 600;
 }
 .m-belt h3 {
@@ -398,7 +395,6 @@ main > .m-section-alt {
 .m-belt-center p { text-align: center; }
 .m-belt-price-block {
   margin-top: auto;
-  height: 4.25rem;
   width: 100%;
 }
 /* Clean price line under each belt paragraph. */
@@ -554,7 +550,6 @@ main > .m-section-alt {
 }
 .m-plan-step p {
   color: var(--text-dim); font-size: 0.9rem; line-height: 1.7;
-  text-align: left;
 }
 
 /* --- Guide Panel (with avatar) --- */
@@ -632,7 +627,8 @@ main > .m-section-alt {
   padding-left: 1rem; border-left: 3px solid var(--brand-200);
 }
 .m-problem-point strong {
-  color: var(--accent); font-weight: 600; display: block; margin-bottom: 0.25rem;
+  /* brand-700, not accent: accent is 4.27:1 on the grey band, under AA. */
+  color: var(--brand-700); font-weight: 600; display: block; margin-bottom: 0.25rem;
   font-size: 1.05rem;
 }
 
@@ -680,7 +676,7 @@ main > .m-section-alt {
 /* --- CTA Section --- */
 .m-cta {
   text-align: center;
-  padding: 8rem 2rem;
+  padding: 5rem 2rem;
 }
 .m-cta h2 {
   font-size: clamp(1.25rem, 3.5vw, 1.75rem);
@@ -691,7 +687,7 @@ main > .m-section-alt {
 /* Big hero-scale headline for the final CTA panel. Scoped under .m-cta to
    win over the `.m-cta p` base paragraph rule. */
 .m-cta p.m-cta-hero,
-.m-cta h1.m-cta-hero {
+.m-cta h2.m-cta-hero {
   font-size: clamp(2rem, 5vw, 3rem);
   font-weight: 700; letter-spacing: -0.03em; line-height: 1.1;
   color: var(--text);
@@ -748,8 +744,12 @@ main > .m-section-alt {
   max-width: none; margin: 0;
   background: var(--brand-600);
 }
-.m-footer a { color: rgba(255,255,255,0.8); text-decoration: none; }
-.m-footer a:hover { color: #fff; }
+.m-footer a {
+  color: #fff; text-decoration: none;
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; min-width: 44px;
+}
+.m-footer a:hover { text-decoration: underline; }
 .m-footer-links { display: flex; gap: 1.5rem; }
 
 /* Floating public chat widget removed — public chat lives at /ask (full page). */
@@ -786,28 +786,12 @@ main > .m-section-alt {
 /* --- Responsive --- */
 @media (max-width: 768px) {
   .m-nav { padding: 0 1rem; }
-  .m-nav-links { display: none; }
-  .m-nav-links.open {
-    display: flex; flex-direction: column;
-    position: absolute; top: var(--nav-h); left: 0; right: 0;
-    /* Fully opaque: at 0.97 the hero's gradient headline ghosted through the
-       open menu on phones. Same hue as the translucent nav bar above it. */
-    background: #fafcff;
-    backdrop-filter: blur(16px);
-    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
-    border-bottom: 1px solid var(--border);
-    padding: 0.75rem; gap: 0.125rem;
-  }
-  .m-nav-links.open .m-nav-link { padding: 0.75rem; }
-  .m-nav-links.open .m-nav-dropdown-menu {
-    position: static; opacity: 1; visibility: visible; transform: none;
-    box-shadow: none; border: none; background: var(--bg2);
-    margin: 0.25rem 0; border-radius: 6px;
-  }
-  .m-hamburger { display: inline-flex; }
   .m-principles { grid-template-columns: repeat(2, 1fr); }
-  /* 5-principle grid: tablet 3 cols (4 on top, 1 centered below); phone 1 col */
-  .m-principles-5 { grid-template-columns: repeat(3, 1fr); }
+  /* 5-principle grid on tablets: 3 on top, 2 centered below (six half-columns,
+     each card spans two; the fourth starts one half-column in). */
+  .m-principles-5 { grid-template-columns: repeat(6, 1fr); }
+  .m-principles-5 .m-principle { grid-column: span 2; }
+  .m-principles-5 .m-principle:nth-child(4) { grid-column: 2 / span 2; }
   .m-problem-split { grid-template-columns: 1fr; gap: 1.5rem; }
   /* Show the robot on mobile too, stacked below the text with a tight gap
      (the base 8rem grid gap is desktop-only). The desktop translateY overlap
@@ -848,16 +832,17 @@ main > .m-section-alt {
   .m-nav-home-links { gap: 0.1rem; flex-wrap: wrap; justify-content: flex-end; }
   .m-nav-home .m-nav-link { padding: 0.4rem 0.5rem; font-size: 0.82rem; }
   /* CTA hero scales down so it never overflows narrow screens. */
-  .m-cta { padding: 4.5rem 1.5rem; }
+  .m-cta { padding: 3rem 1.5rem; }
   .m-cta p.m-cta-hero,
-  .m-cta h1.m-cta-hero { font-size: clamp(1.6rem, 8vw, 2rem); }
+  .m-cta h2.m-cta-hero { font-size: clamp(1.6rem, 8vw, 2rem); }
 }
 
 @media (max-width: 480px) {
   .m-hero-cta { flex-direction: column; align-items: center; }
   /* Phone: principle grids stack to 1 column (orphan-free) */
   .m-principles, .m-principles-5 { grid-template-columns: 1fr; gap: 1rem; }
-  .m-principles-5 .m-principle { padding: 1rem; }
+  .m-principles-5 .m-principle,
+  .m-principles-5 .m-principle:nth-child(4) { padding: 1rem; grid-column: auto; }
 }
 
 /* --- Install Section --- */
@@ -872,7 +857,9 @@ main > .m-section-alt {
   background: #0f172a;
   color: #e2e8f0;
   border-radius: 12px;
-  overflow-x: auto;
+  /* Wrap instead of scrolling: a scrolled line runs under the Copy button. */
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-size: 0.95rem;
   line-height: 1.5;
@@ -981,7 +968,7 @@ main > .m-section-alt {
 @media (max-width: 768px) {
   .m-install-platforms { grid-template-columns: 1fr; }
   .m-install-cmd pre { font-size: 0.8rem; padding: 1rem 4.5rem 1rem 1rem; }
-  .m-install-copy { font-size: 0.72rem; padding: 0.5rem 0.6rem; }
+  .m-install-copy { font-size: 0.75rem; padding: 0.5rem 0.6rem; }
 }
 
 /* Anchor helper — invisible but lets /#id work without nudging layout. */
@@ -1046,10 +1033,12 @@ main > .m-section-alt {
   box-shadow: 0 20px 60px rgba(30,60,120,0.18);
 }
 .m-modal-close {
-  position: absolute; top: 1rem; right: 1rem;
+  position: absolute; top: 0.5rem; right: 0.5rem;
   background: none; border: none; cursor: pointer;
   font-size: 1.4rem; color: var(--text-muted);
-  line-height: 1; padding: 0.2rem 0.4rem;
+  line-height: 1; padding: 0;
+  min-width: 44px; min-height: 44px;
+  display: inline-flex; align-items: center; justify-content: center;
   border-radius: 6px;
 }
 .m-modal-close:hover { background: var(--bg2); }
@@ -1074,7 +1063,7 @@ main > .m-section-alt {
 .m-modal-cmd-wrap {
   display: flex; align-items: center; gap: 0.5rem;
   background: var(--bg2); border: 1px solid var(--brand-200);
-  border-radius: 8px; padding: 0.75rem 0.9rem;
+  border-radius: 8px; padding: 0.25rem 0.25rem 0.25rem 0.9rem;
 }
 .m-modal-cmd {
   flex: 1; font-family: var(--mono, ui-monospace, monospace);
@@ -1083,7 +1072,9 @@ main > .m-section-alt {
 }
 .m-modal-copy {
   background: none; border: none; cursor: pointer;
-  color: var(--text-muted); padding: 0.2rem;
+  color: var(--text-muted); padding: 0;
+  min-width: 44px; min-height: 44px;
+  display: inline-flex; align-items: center; justify-content: center;
   border-radius: 4px; flex-shrink: 0;
 }
 .m-modal-copy:hover { color: var(--brand-600); }
@@ -1217,23 +1208,6 @@ main > .m-section-alt {
   margin: 2rem auto 0;
   padding: 0 1rem;
 }
-.belts-cta-row .btn-primary,
-.belts-cta-row button[data-modal] {
-  display: inline-flex; align-items: center; gap: 0.4rem;
-  padding: 0.85rem 2.25rem;
-  background: var(--accent); color: #fff;
-  border: none; border-radius: var(--radius);
-  font-size: 1rem; font-weight: 550;
-  font-family: var(--font);
-  cursor: pointer;
-  transition: all 0.15s;
-  box-shadow: 0 1px 2px rgba(59,130,246,0.2);
-}
-.belts-cta-row .btn-primary:hover,
-.belts-cta-row button[data-modal]:hover {
-  background: var(--accent-hover);
-  box-shadow: 0 2px 8px rgba(59,130,246,0.25);
-}
 
 /* Skills section (Write / Build / Health) — three subsections.
    WHY: AC 7 — replaces the prior Life + Build matrix sections with a
@@ -1292,8 +1266,10 @@ main > .m-section-alt {
 /* Info tip on a principle card: a small "i" that explains on hover, focus or tap. */
 .m-info { position: relative; display: inline-block; vertical-align: middle; }
 .m-info-btn {
-  background: none; border: 0; padding: 0; cursor: pointer;
-  width: 16px; height: 16px; color: var(--text-dim); display: inline-flex;
+  background: none; border: 0; cursor: pointer;
+  /* A 16px icon in a 44px tap area; the negative margin keeps the layout at 16px. */
+  width: 44px; height: 44px; padding: 14px; margin: -14px;
+  color: var(--text-dim); display: inline-flex;
 }
 .m-info-btn:hover, .m-info-btn:focus-visible { color: var(--accent); }
 .m-info-btn svg { width: 100%; height: 100%; }
