@@ -3,12 +3,12 @@
 cat <<'MSG'
 Robot Dojo now sets up through your coding agent.
 
-1. Private beta, by invitation: send your email and GitHub handle to miyagi@robotdojo.ai.
-2. Accept the GitHub invitation to the repo.
-3. On your Mac, paste this link into Claude Code:
+1. On your Mac, paste this link into Claude Code:
 
    https://github.com/adamkalamchi/dojo
 
-Your agent installs dojo, names and creates your server, and walks you through connecting your accounts.
+2. Your agent signs you in with GitHub, names and creates your server, and installs dojo.
+3. Subscribe on the payment page it opens ($49 a month beta price).
+4. The agent then walks you through connecting your accounts.
 MSG
 exit 1

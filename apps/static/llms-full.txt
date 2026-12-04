@@ -10,7 +10,7 @@ Robot Dojo is a personal AI system that knows you. It gathers your chats, mail, 
 
 ### Who is Robot Dojo for?
 
-Founders, builders, and entrepreneurs tired of repeating themselves to AI. You already have the context (inbox, calendar, meetings, chats), and Robot Dojo turns it into memory that follows you across every session. The private beta is a small cohort, by invitation.
+Founders, builders, and entrepreneurs tired of repeating themselves to AI. You already have the context (inbox, calendar, meetings, chats), and Robot Dojo turns it into memory that follows you across every session. The private beta is a small cohort.
 
 ### Is this like Garry Tan's GBrain?
 
@@ -22,15 +22,15 @@ On White Belt, on your own private server, plus an encrypted backup copy. Both a
 
 ### Can Robot Dojo read my data?
 
-No. Without the key on your Mac, nobody can open your data, Robot Dojo included. Robot Dojo sees your billing details, your invitation, and content-free telemetry (setup steps, error kinds, versions, record counts per source, server health and size), which you can view yourself. Model calls go from your server to the providers you choose, under your own keys.
+No. Without the key on your Mac, nobody can open your data, Robot Dojo included. Robot Dojo sees your billing details, your sign-up, and content-free telemetry (setup steps, error kinds, versions, record counts per source, server health and size), which you can view yourself. Model calls go from your server to the providers you choose, under your own keys.
 
 ### What does it cost?
 
-White Belt is hosted: your own private server, run for you, $200/mo. Black Belt is self-hosted: run it yourself from the open-source repo on your own AWS, free. Either way you bring your own model keys: your Claude plan for chats, and your own Anthropic API key for background work under a budget you set.
+White Belt is hosted: your own private server, run for you, $49/mo beta price. Black Belt is self-hosted: run it yourself from the open-source repo on your own AWS, free. Either way you bring your own model keys: your Claude plan for chats, and your own Anthropic API key for background work under a budget you set.
 
 ### Is it open source?
 
-Yes. The whole repo is open source under the MIT license: https://github.com/adamkalamchi/dojo. During the private beta, the repo is open to invited users.
+Yes. The whole repo is open source under the MIT license: https://github.com/adamkalamchi/dojo.
 
 ### What should I connect?
 
@@ -42,7 +42,7 @@ No. White Belt runs on your own server in the cloud. You need a Mac with Claude 
 
 ### How do I get Robot Dojo?
 
-Robot Dojo is in private beta, by invitation: send your email and GitHub handle to miyagi@robotdojo.ai. Accept the GitHub invitation, then paste https://github.com/adamkalamchi/dojo into Claude Code on your Mac. Your agent installs dojo, names and creates your server, and walks you through connecting your accounts.
+On your Mac, paste https://github.com/adamkalamchi/dojo into Claude Code. Your agent signs you in with GitHub, names and creates your server, and installs dojo. Subscribe on the payment page it opens ($49 a month beta price). The agent then walks you through connecting your accounts.
 
 ## Pages
 
@@ -82,7 +82,7 @@ Privacy Policy — Robot Dojo
 
  The short version
 
- You control your data, even in the cloud. We can't read it. We see billing, your invitation, and content-free numbers about setup and your server.
+ You control your data, even in the cloud. We can't read it. We see billing, your sign-up, and content-free numbers about setup and your server.
 
  Where your data is stored
 
@@ -99,7 +99,7 @@ Privacy Policy — Robot Dojo
 
  Billing, through Stripe: your email, GitHub username, and payment.
 
- Your invitation: your email and GitHub handle, and the server name you choose (it becomes your server's address).
+ Your sign-up: your GitHub username and the server name you choose (it becomes your server's address).
 
  Content-free telemetry, part of the beta: setup steps, errors by type, versions, record counts per source, server health and size. You can view every event with dojo telemetry.
 
@@ -187,7 +187,7 @@ Terms of Service — Robot Dojo
 
  Black Belt is self-hosted: run the open-source code from github.com/adamkalamchi/dojo on your own AWS, free, under the MIT license.
 
- Robot Dojo is in private beta, by invitation. The service may change or stop at any time.
+ Robot Dojo is in private beta. The service may change or stop at any time.
 
  Your data
 
@@ -271,7 +271,7 @@ Licensing — Robot Dojo
 
  Last updated: 2026-11-30
 
- The whole Robot Dojo repo is open source under the MIT license: github.com/adamkalamchi/dojo. During the private beta, the repo is open to invited users.
+ The whole Robot Dojo repo is open source under the MIT license: github.com/adamkalamchi/dojo.
 
 
  See exactly what your AI does with your data.
