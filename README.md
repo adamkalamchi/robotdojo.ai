@@ -1,8 +1,8 @@
 # robotdojo.ai
 
-The public site, served by Vercel from `apps/` (`vercel.json`; `middleware.js` sends the retired app paths home).
+The public site, served by Vercel from `apps/` (`vercel.json`, which also sends retired app paths home).
 
-- Pages: `apps/index.html` and the legal pages (`privacy`, `terms`, `licensing`, `auth-google-guidance`).
+- Pages: `apps/index.html` and the legal pages (`privacy`, `terms`, `licensing`).
 - Crawlers: `apps/static/robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`.
 - `apps/hosted.json`: hosted dojo's operator settings (price, payment and billing links, the join service, the GitHub
   sign-in app, the repo customers clone), which a customer's clone of dojo fetches. They live here, never in dojo.
