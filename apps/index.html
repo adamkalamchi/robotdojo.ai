@@ -76,7 +76,7 @@
     "author": { "@id": "https://robotdojo.ai/#organization" },
     "publisher": { "@id": "https://robotdojo.ai/#organization" },
     "offers": [
-      { "@type": "Offer", "name": "White Belt (hosted)", "price": "49", "priceCurrency": "USD", "availability": "https://schema.org/LimitedAvailability" },
+      { "@type": "AggregateOffer", "name": "White Belt (hosted)", "lowPrice": "49", "highPrice": "149", "offerCount": "3", "priceCurrency": "USD", "availability": "https://schema.org/LimitedAvailability" },
       { "@type": "Offer", "name": "Black Belt (self-hosted)", "price": "0", "priceCurrency": "USD" }
     ]
   }
@@ -187,7 +187,7 @@
       <ul class="m-modal-steps">
         <li>On your Mac, paste this link into Claude Code</li>
         <li>Your agent signs you in with GitHub, has you name your server, creates it, and installs dojo</li>
-        <li>Subscribe on the payment page it opens ($49 a month beta price)</li>
+        <li>Subscribe on the payment page it opens (from $49 a month beta price)</li>
         <li>The agent then walks you through connecting your accounts</li>
       </ul>
       <div class="m-modal-cmd-wrap">
@@ -365,7 +365,13 @@
             <h3><em>Hosted</em></h3>
             <p>Your own private server, run for you. Locked with your key, so only you can open it.</p>
             <div class="m-belt-price-block">
-              <p class="m-belt-price m-belt-price-display"><span data-price-belt="white">$49/mo</span> beta price</p>
+              <p class="m-belt-price m-belt-price-display">From $49/mo beta price</p>
+              <ul class="m-belt-sizes">
+                <li><b>Small $49/mo</b><span>4 GB memory, 1 processor</span></li>
+                <li><b>Medium $99/mo</b><span>8 GB memory, 2 processors</span></li>
+                <li><b>Large $149/mo</b><span>16 GB memory, 4 processors</span></li>
+              </ul>
+              <p class="m-belt-sizes-note">Everyone starts on Small. Your agent recommends a bigger size before your server slows, and it changes only when you approve.</p>
             </div>
           </article>
           <article class="m-belt m-belt-featured m-belt-center belt-card black">
@@ -399,7 +405,7 @@
         <article class="m-plan-step">
           <span class="m-plan-num">2</span>
           <h3>Subscribe</h3>
-          <p>$49 a month beta price, on the payment page your agent opens. Then it walks you through your accounts.</p>
+          <p>From $49 a month beta price, on the payment page your agent opens. Then it walks you through your accounts.</p>
         </article>
         <article class="m-plan-step">
           <span class="m-plan-num">3</span>
@@ -425,7 +431,7 @@
           <ul class="m-install-steps">
             <li>On your Mac, paste the link above into Claude Code</li>
             <li>Your agent signs you in with GitHub, has you name your server, creates it, and installs dojo</li>
-            <li>Subscribe on the payment page it opens ($49 a month beta price)</li>
+            <li>Subscribe on the payment page it opens (from $49 a month beta price)</li>
             <li>The agent then walks you through connecting your accounts</li>
           </ul>
         </div>

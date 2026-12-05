@@ -26,7 +26,7 @@ No. Without your key, nobody can open your data, Robot Dojo included. Robot Dojo
 
 ### What does it cost?
 
-White Belt is hosted: your own private server, run for you, $49/mo beta price. Black Belt is self-hosted: run it yourself from the open-source repo on your own AWS, free. Either way you bring your own model keys: your Claude plan for chats, and your own Anthropic API key for background work under a budget you set.
+White Belt is hosted: your own private server, run for you, in three sizes at beta prices: Small $49/mo (4 GB memory, 1 processor), Medium $99/mo (8 GB, 2 processors), Large $149/mo (16 GB, 4 processors). Everyone starts on Small; their agent recommends a bigger size before the server slows, and it changes only when they approve. Black Belt is self-hosted: run it yourself from the open-source repo on your own AWS, free. Either way you bring your own model keys: your Claude plan for chats, and your own Anthropic API key for background work under a budget you set.
 
 ### Is it open source?
 
@@ -42,7 +42,7 @@ No. White Belt runs on your own server in the cloud. You need a Mac with Claude 
 
 ### How do I get Robot Dojo?
 
-On your Mac, paste https://github.com/adamkalamchi/dojo into Claude Code. Your agent signs you in with GitHub, has you name your server, creates it, and installs dojo. Subscribe on the payment page it opens ($49 a month beta price). The agent then walks you through connecting your accounts.
+On your Mac, paste https://github.com/adamkalamchi/dojo into Claude Code. Your agent signs you in with GitHub, has you name your server, creates it, and installs dojo. Subscribe on the payment page it opens (from $49 a month beta price). The agent then walks you through connecting your accounts.
 
 ## Pages
 
