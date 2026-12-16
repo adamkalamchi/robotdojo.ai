@@ -42,7 +42,7 @@ No. White Belt runs on your own server in the cloud. You need a Mac with Claude 
 
 ### How do I get Robot Dojo?
 
-On your Mac, paste https://github.com/adamkalamchi/dojo into Claude Code. Your agent signs you in with GitHub, has you name your server, creates it, and installs dojo. Subscribe on the payment page it opens (from $49 a month beta price). The agent then walks you through connecting your accounts.
+Robot Dojo needs a Mac with Claude Code. Subscribe on robotdojo.ai (from $49 a month beta price). The page after payment shows one line: paste it into Claude Code on your Mac. Your agent has you name your server, creates it, and installs dojo, then walks you through connecting your accounts. Or run it yourself, free: paste https://github.com/adamkalamchi/dojo into Claude Code.
 
 ## Pages
 
@@ -64,9 +64,9 @@ We cannot read either.
 
 #### What we can see
 
-- Billing, through Stripe: your email, GitHub username, and payment.
+- Billing, through Stripe: your email and payment.
 
-- Your sign-up: your GitHub username and account ID, and the server name you choose (it becomes your server's address).
+- Your sign-up: the server name you choose (it becomes your server's address).
 
 - Content-free telemetry: setup steps, errors by type, versions, record counts per source, server health and size. Your agent can show you every event sent.
 
