@@ -18,7 +18,8 @@
     .m-content h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.05;margin:0 0 14px;letter-spacing:0}
     .m-content p,.m-content li{font-size:1rem}
     .m-content a{color:#0b57d0}
-    .m-install-cmd pre{white-space:pre-wrap;word-break:break-all}
+    .m-steps li{margin:0 0 14px;padding-left:4px}
+    .m-install-cmd pre{white-space:pre-wrap;overflow-wrap:anywhere}
   </style>
 </head>
 <body data-app="website" data-app-flow="setup">
@@ -33,14 +34,18 @@
   </nav>
   <main class="m-content" role="main">
     <h1>Set up Robot Dojo</h1>
-    <div id="ready" hidden>
-      <p>Copy this line and paste it into your coding agent on your Mac (Claude Code, Codex or Cursor). Your agent has you name your server, creates it, and installs dojo.</p>
-      <div class="m-install-cmd">
-        <pre><code id="join-line"></code></pre>
-        <button type="button" class="m-install-copy" aria-label="Copy" data-copy-target="join-line">Copy</button>
-      </div>
-      <p>The code in it claims your one server. Keep it to yourself until setup has started.</p>
-    </div>
+    <ol id="ready" class="m-steps" hidden>
+      <li>On your Mac, open Claude Code, Codex or Cursor. None yet? <a href="https://claude.com/product/claude-code">Get Claude Code</a>.</li>
+      <li>Copy this line and paste it there:
+        <div class="m-install-cmd">
+          <pre><code id="join-line"></code></pre>
+          <button type="button" class="m-install-copy" aria-label="Copy" data-copy-target="join-line">Copy</button>
+        </div>
+      </li>
+      <li>Name your server when it asks. It creates your server and installs dojo.</li>
+      <li>Do each step it gives you, one at a time: about an hour at the keyboard in all.</li>
+      <li>Keep this line to yourself: its code claims your one server.</li>
+    </ol>
   </main>
   <script>
     // Kept for this tab only, so a reload after the code leaves the address bar still shows it.
