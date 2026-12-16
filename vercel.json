@@ -132,11 +132,6 @@
       "permanent": true
     },
     {
-      "source": "/setup",
-      "destination": "/#install",
-      "permanent": false
-    },
-    {
       "source": "/subscription",
       "destination": "/",
       "permanent": false
@@ -160,6 +155,11 @@
       "source": "/apps/workbench/:path*",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/joined",
+      "destination": "/setup",
+      "permanent": false
     }
   ],
   "rewrites": [

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Subscribed — Robot Dojo</title>
+  <title>Set up — Robot Dojo</title>
   <!-- Stripe sends a payer here after payment with their checkout id, which claims their server: never indexed, never
        sent on as a referrer, no analytics, and taken out of the address bar once read. -->
   <meta name="robots" content="noindex,nofollow">
@@ -21,7 +21,7 @@
     .m-install-cmd pre{white-space:pre-wrap;word-break:break-all}
   </style>
 </head>
-<body data-app="website" data-app-flow="joined">
+<body data-app="website" data-app-flow="setup">
   <div class="m-beta-banner m-beta-banner-static" role="status" aria-live="polite">Beta</div>
   <nav class="m-nav marketing-nav" role="navigation" aria-label="Main">
     <a href="/" class="m-nav-brand" aria-label="Robot Dojo home">
@@ -32,7 +32,7 @@
     </a>
   </nav>
   <main class="m-content" role="main">
-    <h1>You're subscribed</h1>
+    <h1>Set up Robot Dojo</h1>
     <div id="ready" hidden>
       <p>Copy this line and paste it into your coding agent on your Mac (Claude Code, Codex or Cursor). Your agent has you name your server, creates it, and installs dojo.</p>
       <div class="m-install-cmd">
@@ -41,8 +41,9 @@
       </div>
       <p>The code in it claims your one server. Keep it to yourself until setup has started.</p>
     </div>
-    <p id="missing" hidden>This page has no checkout code. Write to <a href="mailto:miyagi@robotdojo.ai">miyagi@robotdojo.ai</a>
-      from the email you paid with.</p>
+    <p id="missing" hidden>Your setup line appears here after you <a href="https://buy.stripe.com/5kQeVceEC68DglVc3K6EU00">subscribe</a>.
+      Already paid and lost it? Write to <a href="mailto:miyagi@robotdojo.ai">miyagi@robotdojo.ai</a> from the email you
+      paid with.</p>
   </main>
   <script>
     const code = new URLSearchParams(location.search).get('checkout') ?? '';
