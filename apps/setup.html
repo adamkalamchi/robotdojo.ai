@@ -43,7 +43,9 @@
     </div>
   </main>
   <script>
-    const code = new URLSearchParams(location.search).get('checkout') ?? '';
+    // Kept for this tab only, so a reload after the code leaves the address bar still shows it.
+    const code = new URLSearchParams(location.search).get('checkout') ?? sessionStorage.getItem('checkout') ?? '';
+    sessionStorage.setItem('checkout', code);
     const ok = /^cs_(live|test)_[A-Za-z0-9]{10,250}$/.test(code);
     if (ok) document.getElementById('join-line').textContent =
       `Set up my hosted dojo from https://github.com/adamkalamchi/dojo with checkout code ${code}`;
