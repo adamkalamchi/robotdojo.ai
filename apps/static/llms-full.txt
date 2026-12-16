@@ -100,7 +100,7 @@ This website may use basic analytics to understand traffic.
 
 #### Contact
 
-miyagi@robotdojo.ai
+adam@robotdojo.ai
 
 ### Terms of Service
 
@@ -152,7 +152,7 @@ These terms may change as the product evolves. Continued use means you accept th
 
 #### Contact
 
-miyagi@robotdojo.ai
+adam@robotdojo.ai
 
 ### Licensing
 
@@ -180,4 +180,4 @@ Across both, your data is yours. The license governs the Robot Dojo software, no
 
 #### Contact
 
-miyagi@robotdojo.ai
+adam@robotdojo.ai

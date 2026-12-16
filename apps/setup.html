@@ -41,16 +41,15 @@
       </div>
       <p>The code in it claims your one server. Keep it to yourself until setup has started.</p>
     </div>
-    <p id="missing" hidden>Your setup line appears here after you <a href="https://buy.stripe.com/5kQeVceEC68DglVc3K6EU00">subscribe</a>.
-      Already paid and lost it? Write to <a href="mailto:miyagi@robotdojo.ai">miyagi@robotdojo.ai</a> from the email you
-      paid with.</p>
   </main>
   <script>
     const code = new URLSearchParams(location.search).get('checkout') ?? '';
     const ok = /^cs_(live|test)_[A-Za-z0-9]{10,250}$/.test(code);
     if (ok) document.getElementById('join-line').textContent =
       `Set up my hosted dojo from https://github.com/adamkalamchi/dojo with checkout code ${code}`;
-    document.getElementById(ok ? 'ready' : 'missing').hidden = false;
+    // Only the payment page sends a code here: anyone else goes to pay first.
+    if (!ok) location.replace('https://buy.stripe.com/5kQeVceEC68DglVc3K6EU00');
+    document.getElementById('ready').hidden = !ok;
     history.replaceState(null, '', location.pathname);
   </script>
 </body>
