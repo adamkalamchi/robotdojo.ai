@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subscribed — Robot Dojo</title>
+  <!-- Stripe sends a payer here after payment with their checkout id, which claims their server: never indexed, never
+       sent on as a referrer, no analytics, and taken out of the address bar once read. -->
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+  <link rel="apple-touch-icon" href="/static/icon-180.png">
+  <link rel="stylesheet" href="/static/shared/marketing.css">
+  <script type="module">import { initMarketing } from '/static/shared/marketing.js'; initMarketing();</script>
+  <style>
+    body{margin:0;background:#fff;color:#171717;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}
+    .m-content{box-sizing:border-box;max-width:820px;margin:0 auto;padding:48px 24px 72px}
+    .m-content h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.05;margin:0 0 14px;letter-spacing:0}
+    .m-content p,.m-content li{font-size:1rem}
+    .m-content a{color:#0b57d0}
+    .m-install-cmd pre{white-space:pre-wrap;word-break:break-all}
+  </style>
+</head>
+<body data-app="website" data-app-flow="joined">
+  <div class="m-beta-banner m-beta-banner-static" role="status" aria-live="polite">Beta</div>
+  <nav class="m-nav marketing-nav" role="navigation" aria-label="Main">
+    <a href="/" class="m-nav-brand" aria-label="Robot Dojo home">
+      <img src="/static/img/logo.svg" alt="" width="36" height="36">
+      <span class="m-nav-brand-text">
+        <span class="m-nav-brand-name">Robot Dojo</span>
+      </span>
+    </a>
+  </nav>
+  <main class="m-content" role="main">
+    <h1>You're subscribed</h1>
+    <div id="ready" hidden>
+      <p>On your Mac, paste this into Claude Code. Your agent has you name your server, creates it, and installs dojo.</p>
+      <div class="m-install-cmd">
+        <pre><code id="join-line"></code></pre>
+        <button type="button" class="m-install-copy" aria-label="Copy" data-copy-target="join-line">Copy</button>
+      </div>
+      <p>The code in it claims your one server. Keep it to yourself until setup has started.</p>
+    </div>
+    <p id="missing" hidden>This page has no checkout code. Write to <a href="mailto:miyagi@robotdojo.ai">miyagi@robotdojo.ai</a>
+      from the email you paid with.</p>
+  </main>
+  <script>
+    const code = new URLSearchParams(location.search).get('checkout') ?? '';
+    const ok = /^cs_(live|test)_[A-Za-z0-9]{10,250}$/.test(code);
+    if (ok) document.getElementById('join-line').textContent =
+      `Set up my hosted dojo from https://github.com/adamkalamchi/dojo with checkout code ${code}`;
+    document.getElementById(ok ? 'ready' : 'missing').hidden = false;
+    history.replaceState(null, '', location.pathname);
+  </script>
+</body>
+</html>

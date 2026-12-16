@@ -4,8 +4,11 @@ The public site, served by Vercel from `apps/` (`vercel.json`, which also sends 
 
 - Pages: `apps/index.html` and the legal pages (`privacy`, `terms`, `licensing`).
 - Crawlers: `apps/static/robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`.
-- `apps/hosted.json`: hosted dojo's operator settings (price, payment and billing links, the join service, the GitHub
-  sign-in app, the repo customers clone), which a customer's clone of dojo fetches. They live here, never in dojo.
+- `apps/hosted.json`: hosted dojo's operator settings (price, payment and billing links, the join service, the repo
+  customers clone), which a customer's clone of dojo fetches. They live here, never in dojo.
+- `apps/joined.html`: where the payment link sends a payer (its after-completion URL,
+  `https://robotdojo.ai/joined?checkout={CHECKOUT_SESSION_ID}`): the line with their checkout code to paste into
+  Claude Code.
 
 Moved here on 2026-12-01 from the retired Robot Dojo repo's `apps/` folder, as built at its commit 091cab4, without
 that system's personal job templates (`static/launch-agents/`).
