@@ -19,7 +19,10 @@
     .m-content p,.m-content li{font-size:1rem}
     .m-content a{color:#0b57d0}
     .m-steps li{margin:0 0 14px;padding-left:4px}
-    .m-install-cmd pre{white-space:pre-wrap;overflow-wrap:anywhere}
+    .m-steps .m-install-cmd{max-width:none;margin:10px 0 0}
+    .m-install-cmd pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f3f4f6;color:#171717;border:1px solid #e5e7eb;box-shadow:none}
+    .m-install-copy{background:#fff;color:#171717;border:1px solid #d1d5db}
+    .m-install-copy:hover{background:#e5e7eb;border-color:#d1d5db}
   </style>
 </head>
 <body data-app="website" data-app-flow="setup">
@@ -35,7 +38,7 @@
   <main class="m-content" role="main">
     <h1>Set up Robot Dojo</h1>
     <ol id="ready" class="m-steps" hidden>
-      <li>On your Mac, open Claude Code, Codex or Cursor. None yet? <a href="https://claude.com/product/claude-code">Get Claude Code</a>.</li>
+      <li>On your Mac, open Claude Code (or a similar coding agent).</li>
       <li>Copy this line and paste it there:
         <div class="m-install-cmd">
           <pre><code id="join-line"></code></pre>
