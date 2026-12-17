@@ -38,11 +38,11 @@ Start with the accounts that already know you: your Google accounts (mail, calen
 
 ### Do I need a dedicated computer?
 
-No. White Belt runs on your own server in the cloud. You need a Mac with Claude Code to set it up. Your Mac holds one of the two keys, and your server asks it again whenever it restarts.
+No. White Belt runs on your own server in the cloud. You need a Mac with macOS 15 or later and Claude Code to set it up. Your Mac holds one of the two keys, and your server asks it again whenever it restarts.
 
 ### How do I get Robot Dojo?
 
-Robot Dojo needs a Mac; it works best with Claude Code, and any coding agent can set it up. Subscribe on robotdojo.ai (from $49 a month beta price). The page after payment shows one line: paste it into your coding agent on your Mac. Your agent has you name your server, creates it, and installs dojo, then walks you through connecting your accounts. Or run it yourself, free: paste https://github.com/adamkalamchi/dojo into your coding agent.
+Robot Dojo needs a Mac with macOS 15 or later; it works best with Claude Code, and any coding agent can set it up. Subscribe on robotdojo.ai (from $49 a month beta price). The page after payment shows one line: paste it into your coding agent on your Mac. Your agent has you name your server, creates it, and installs dojo, then walks you through connecting your accounts. Or run it yourself, free: paste https://github.com/adamkalamchi/dojo into your coding agent.
 
 ## Pages
 
